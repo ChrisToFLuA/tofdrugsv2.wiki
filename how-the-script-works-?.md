@@ -9,3 +9,9 @@ Options.afkf = false                -- config if the afk farm is allow (true | f
 this option allows you to craft or harvest without interruption until your inventory is full, you have no more resources on you or you stop the action.
 ### how to stop action ?
 * Just push [E] if u don't use ox_target, or repeat the target action. when you do that, there's a notification like 'stop in progress' and the action will stop at the end of the timer circle.
+
+## inventory
+```
+Options.inventory = 'default'       -- config your inventory here (oxinventory | default)
+```
+* All script functions related to inventory and items are written to be compatible with the default esx inventory, or ox_inventory, as well.
