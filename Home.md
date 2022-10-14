@@ -6,4 +6,6 @@ if you have any problem starting the resource, make sure you have :
 * start them before the tofdrugsv2 resource in your server.cfg
 * active Options.Debug in drugsconfig.lua
 
+then you can open an issue [open issue](https://github.com/ChrisToFLuA/tofdrugsv2/issues/new?assignees=ChrisToFLuA&labels=&template=issues.md&title=%5Binstallation%5D+or+%5Binuse%5D+-+issues)
+
 
