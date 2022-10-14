@@ -22,7 +22,7 @@ Options.oxtarget = false            -- config if you want to use oxtarget
 ```
 * The script is designed to work without any target as well as with the ox_target.
 
-## minimum police for actions end delay for alerts
+## minimum police for actions, delay and % of chances for alerts
 ```
 Options.mincopsh = 0                -- config here the minimum number of cops to harvest
 Options.mincopsc = 0                -- config here the minimum number of cops to craft
