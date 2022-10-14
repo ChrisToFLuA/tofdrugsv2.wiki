@@ -1,7 +1,11 @@
+## script start
+* When the script starts, the resource receives the different authentication keys, then loads the server-side config.
+* Each time a client connects, the script will check if he is not 'police' or 'ambulance' to know if he should load the resource or not.Then the client receives its own authentication keys to authenticate the client/server relationship. Once the keys are issued and verified, the config loads on the client side and the functions run.
+
 ## afk farm
 ```
 Options.afkf = false                -- config if the afk farm is allow (true | false)
 ```
 this option allows you to craft or harvest without interruption until your inventory is full, you have no more resources on you or you stop the action.
 ### how to stop action ?
-* just push [E] if u don't use ox_target, or repeat the target action. when you do that, there's a notification like 'stop in progress' and the action will stop at the end of the timer circle.
+* Just push [E] if u don't use ox_target, or repeat the target action. when you do that, there's a notification like 'stop in progress' and the action will stop at the end of the timer circle.
