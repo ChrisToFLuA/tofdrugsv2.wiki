@@ -21,3 +21,14 @@ Options.inventory = 'default'       -- config your inventory here (oxinventory |
 Options.oxtarget = false            -- config if you want to use oxtarget
 ```
 * The script is designed to work without any target as well as with the ox_target.
+
+## minimum police for actions end delay for alerts
+```
+Options.mincopsh = 0                -- config here the minimum number of cops to harvest
+Options.mincopsc = 0                -- config here the minimum number of cops to craft
+Options.mincopss = 0                -- config here the minimum number of cops to sell to narcos
+Options.mincopsnpc = 0              -- config here the minimum number of cops to sell to npc
+Options.alertlspdw = 10             -- config here the % of chance that cops will be alerted when there's wholesale sell
+Options.alertlspdnpc = 20           -- config here the % of chance that cops will be alerted when there's npc sell
+Options.delayblip = 60000           -- config here the delay of the blip lspd when there' npc sell
+```
