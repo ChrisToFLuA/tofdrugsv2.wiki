@@ -15,3 +15,9 @@ this option allows you to craft or harvest without interruption until your inven
 Options.inventory = 'default'       -- config your inventory here (oxinventory | default)
 ```
 * All script functions related to inventory and items are written to be compatible with the default esx inventory, or ox_inventory, as well.
+
+## target
+```
+Options.oxtarget = false            -- config if you want to use oxtarget
+```
+* The script is designed to work without any target as well as with the ox_target.
