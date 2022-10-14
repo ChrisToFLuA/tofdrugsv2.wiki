@@ -32,3 +32,12 @@ Options.alertlspdw = 10             -- config here the % of chance that cops wil
 Options.alertlspdnpc = 20           -- config here the % of chance that cops will be alerted when there's npc sell
 Options.delayblip = 60000           -- config here the delay of the blip lspd when there' npc sell
 ```
+
+## Webhooks
+* it is advisable to create your webhooks on a discord different from the main discord
+* webhook cheat = webhook with information needed to ban offline a cheater (triggers research etc.)
+* webhook stats = to let you know where is illegal on your server. When a player disconnects, global stats for manufacturing, processing, sales, etc. on your discord (can also be useful for refunds etc.).
+
+## harvest items
+* The drug system is preconfigured, but you can completely modify it if you want, as long as you respect the structure of the table.
+you can add items for harvest, delete some, just make sure to keep the 'act' field intact at the end of the line, and report the items you create or delete in the 'itemstocreate' table if you have selected automatic management items by the script.
